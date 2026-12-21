@@ -55,6 +55,7 @@
 |      [IDM](https://www.internetdownloadmanager.com/)      |  下载管理器[Repack](https://xiaodao.lanzout.com/b032c3whmd)  |        [Imagine](https://www.nyam.pe.kr/dev/imagine/)        |                    专业看图软件[Repack]()                    |
 |               [PixPin](https://pixpin.cn/)                | 截图工具[Repack](https://download.pixpin.cn/PixPin_2.0.0.3.zip) |     [SublimeText](https://www.sublimetext.com/download)      |  文本编辑器[Repack](https://xiaodao.lanzoux.com/b0dqc4pgh)   |
 |         [WiseCare](https://www.wisecleaner.com/)          | 系统清理优化[Repack](https://xiaodao.lanzout.com/b032daarkh) |    [Navicat](https://www.navicat.com.cn/products#navicat)    |    数据库管理[Repack](https://www.123pan.cn/s/HQeA-7R1Sh)    |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - | - |
 
 
 
